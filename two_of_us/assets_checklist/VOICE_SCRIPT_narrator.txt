@@ -1,0 +1,321 @@
+VOICE SCRIPT - NARRATOR - 73 lines
+Generate each line, save it as the file shown on the right. Same order as the story.
+[opt] = narrator choice prompt, optional (the game stays silent if the file is missing).
+
+===== Friday - Arrival =====
+
+narrator_001
+Friday, 7 pm. Their first apartment. Half the boxes are open. The other half contain things nobody remembers buying.
+  -> assets/audio/narrator/friday_7_pm_their_first_apartment_half_the_b_c59429.mp3
+
+===== Friday - The thermostat =====
+
+narrator_002 [opt]
+You both reach for the dial...
+  -> assets/audio/narrator/you_both_reach_for_the_dial_22893b.mp3
+
+narrator_003
+Fun fact: you just did game theory. Nobody tell the player. They think this is a comedy.
+  -> assets/audio/narrator/fun_fact_you_just_did_game_theory_nobody_tel_3e5ad9.mp3
+
+===== Friday - The couch =====
+
+narrator_004
+Warning: the following scene contains furniture. Viewer discretion is advised.
+  -> assets/audio/narrator/warning_the_following_scene_contains_furnitu_77a788.mp3
+
+narrator_005 [opt]
+You both grab the couch. Where does it face?
+  -> assets/audio/narrator/you_both_grab_the_couch_where_does_it_face_d90c37.mp3
+
+narrator_006
+On three, Emma pushed toward the TV. Adam pushed toward the window.
+  -> assets/audio/narrator/on_three_emma_pushed_toward_the_tv_adam_push_911de8.mp3
+
+narrator_007
+The couch has not moved an inch. It is already the most mature member of this household.
+  -> assets/audio/narrator/the_couch_has_not_moved_an_inch_it_is_alread_7172ee.mp3
+
+narrator_008 [opt]
+Round two. Same couch, same people. Say nothing and push on three.
+  -> assets/audio/narrator/round_two_same_couch_same_people_say_nothing_192e80.mp3
+
+narrator_009
+On three, Emma pushed toward the TV. Adam pushed toward the TV.
+  -> assets/audio/narrator/on_three_emma_pushed_toward_the_tv_adam_push_a3f1b4.mp3
+
+narrator_010
+You both agreed! The couch is facing the TV, and somehow nobody has filed a furniture-related complaint.
+  -> assets/audio/narrator/you_both_agreed_the_couch_is_facing_the_tv_a_feb25c.mp3
+
+narrator_011
+Nobody wants to move it ever again. Economists call that stable. You call it Tuesday.
+  -> assets/audio/narrator/nobody_wants_to_move_it_ever_again_economist_44f986.mp3
+
+narrator_012
+On three, Emma pushed toward the window. Adam pushed toward the TV.
+  -> assets/audio/narrator/on_three_emma_pushed_toward_the_window_adam_a3de67.mp3
+
+narrator_013
+On three, Emma pushed toward the window. Adam pushed toward the window.
+  -> assets/audio/narrator/on_three_emma_pushed_toward_the_window_adam_084d0f.mp3
+
+narrator_014
+Sunlight wins! The couch faces the window, and Adam is already calculating the exact angle of the TV's reflection.
+  -> assets/audio/narrator/sunlight_wins_the_couch_faces_the_window_and_12b887.mp3
+
+narrator_015
+Two stubborn people, one couch. It now faces a corner of the room. It is, somehow, still comfortable.
+  -> assets/audio/narrator/two_stubborn_people_one_couch_it_now_faces_a_0ea25c.mp3
+
+===== Friday - Movie night =====
+
+narrator_016 [opt]
+Popcorn in one hand, the box of a board game in the other. What do you pick?
+  -> assets/audio/narrator/popcorn_in_one_hand_the_box_of_a_board_game_f61031.mp3
+
+narrator_017
+On three: Emma reaches for the movie. Adam reaches for the movie.
+  -> assets/audio/narrator/on_three_emma_reaches_for_the_movie_adam_rea_247837.mp3
+
+narrator_018
+On three: Emma reaches for the board game. Adam reaches for the board game.
+  -> assets/audio/narrator/on_three_emma_reaches_for_the_board_game_ada_1617c6.mp3
+
+narrator_019
+On three: Emma reaches for the board game. Adam reaches for the movie.
+  -> assets/audio/narrator/on_three_emma_reaches_for_the_board_game_ada_3f5a6e.mp3
+
+narrator_020
+A standoff. Popcorn in one hand. Board game in the other. Nobody blinks.
+  -> assets/audio/narrator/a_standoff_popcorn_in_one_hand_board_game_in_e91449.mp3
+
+narrator_021 [opt]
+Round two. Be honest this time.
+  -> assets/audio/narrator/round_two_be_honest_this_time_416408.mp3
+
+narrator_022
+On three: Emma reaches for the movie. Adam reaches for the board game.
+  -> assets/audio/narrator/on_three_emma_reaches_for_the_movie_adam_rea_bcc292.mp3
+
+===== Friday - The remote =====
+
+narrator_023 [opt]
+Round 1. Where does the remote go?
+  -> assets/audio/narrator/round_1_where_does_the_remote_go_b4ce15.mp3
+
+narrator_024
+Adam lifts the right cushion...
+  -> assets/audio/narrator/adam_lifts_the_right_cushion_65f62e.mp3
+
+narrator_025 [opt]
+Round 2. Where does the remote go?
+  -> assets/audio/narrator/round_2_where_does_the_remote_go_6ac932.mp3
+
+narrator_026
+Adam lifts the left cushion...
+  -> assets/audio/narrator/adam_lifts_the_left_cushion_dea485.mp3
+
+narrator_027 [opt]
+Round 3. Where does the remote go?
+  -> assets/audio/narrator/round_3_where_does_the_remote_go_df342f.mp3
+
+narrator_028
+Emma flips a coin. Tails: the right cushion.
+  -> assets/audio/narrator/emma_flips_a_coin_tails_the_right_cushion_56c445.mp3
+
+narrator_029 [opt]
+Round 4. Where does the remote go?
+  -> assets/audio/narrator/round_4_where_does_the_remote_go_d6c77c.mp3
+
+narrator_030 [opt]
+Round 5. Where does the remote go?
+  -> assets/audio/narrator/round_5_where_does_the_remote_go_633a61.mp3
+
+narrator_031
+Emma flips a coin. Heads: the left cushion.
+  -> assets/audio/narrator/emma_flips_a_coin_heads_the_left_cushion_1b05e6.mp3
+
+===== Conversations with Adam (any day) =====
+
+narrator_032 [opt]
+Do you press him?
+  -> assets/audio/narrator/do_you_press_him_4110a5.mp3
+
+===== Exploring objects (any day) =====
+
+narrator_033
+Adam's phone. Mom: 'How's the apartment? Send photos!' 12 unread.
+  -> assets/audio/narrator/adam_s_phone_mom_how_s_the_apartment_send_ph_ea9817.mp3
+
+narrator_034 [opt]
+Gerald is doing fine.
+  -> assets/audio/narrator/gerald_is_doing_fine_178a43.mp3
+
+narrator_035
+Something tells you this thermostat will matter later.
+  -> assets/audio/narrator/something_tells_you_this_thermostat_will_mat_99d841.mp3
+
+narrator_036
+Batteries, takeout menus, and a bundle of old ticket stubs tied with string. Next to them, a napkin with a bad drawing of a cat.
+  -> assets/audio/narrator/batteries_takeout_menus_and_a_bundle_of_old_a75527.mp3
+
+narrator_037
+Nora: 'Did you finish the box yet? Sunday is going to be perfect.'
+  -> assets/audio/narrator/nora_did_you_finish_the_box_yet_sunday_is_go_ee3b44.mp3
+
+narrator_038
+Adam: 'Almost. Hiding it where she won't look.'
+  -> assets/audio/narrator/adam_almost_hiding_it_where_she_won_t_look_801d52.mp3
+
+===== Object comments (any day) =====
+
+narrator_039
+The kitchen door is blocked by a box. Sort out the couch first. Priorities.
+  -> assets/audio/narrator/the_kitchen_door_is_blocked_by_a_box_sort_ou_211e5a.mp3
+
+===== Night events and day changes =====
+
+narrator_040
+Knock knock. Right as you were heading to bed.
+  -> assets/audio/narrator/knock_knock_right_as_you_were_heading_to_bed_11d393.mp3
+
+narrator_041
+From the hallway: 'Hi! 3B! Could I borrow your drill until Monday?'
+  -> assets/audio/narrator/from_the_hallway_hi_3b_could_i_borrow_your_d_8781c9.mp3
+
+narrator_042
+The lights flicker back on.
+  -> assets/audio/narrator/the_lights_flicker_back_on_98712c.mp3
+
+narrator_043 [opt]
+Gerald is lying in a pile of soil.
+  -> assets/audio/narrator/gerald_is_lying_in_a_pile_of_soil_ca84c9.mp3
+
+narrator_044
+Behind the batteries, a letter, soft from being handled. It starts with your name.
+  -> assets/audio/narrator/behind_the_batteries_a_letter_soft_from_bein_4369ca.mp3
+
+narrator_045
+Two candles, one lighter, zero emergencies.
+  -> assets/audio/narrator/two_candles_one_lighter_zero_emergencies_b159b1.mp3
+
+===== Saturday - The dishes =====
+
+narrator_046 [opt]
+Saturday, 9 am: breakfast dishes. What does Emma do?
+  -> assets/audio/narrator/saturday_9_am_breakfast_dishes_what_does_emm_e29a3b.mp3
+
+narrator_047 [opt]
+Saturday, 1 pm: lunch dishes. What does Emma do?
+  -> assets/audio/narrator/saturday_1_pm_lunch_dishes_what_does_emma_do_b533cf.mp3
+
+narrator_048
+You both chose peace. The sink chose violence.
+  -> assets/audio/narrator/you_both_chose_peace_the_sink_chose_violence_15605e.mp3
+
+narrator_049 [opt]
+Saturday, 5 pm: snack time dishes. What does Emma do?
+  -> assets/audio/narrator/saturday_5_pm_snack_time_dishes_what_does_em_3da7ab.mp3
+
+narrator_050 [opt]
+Saturday, 9 pm: dinner dishes. What does Emma do?
+  -> assets/audio/narrator/saturday_9_pm_dinner_dishes_what_does_emma_d_679b37.mp3
+
+===== Saturday - The groceries =====
+
+narrator_051
+Budget check: two baskets out of four. The snacks are in danger.
+  -> assets/audio/narrator/budget_check_two_baskets_out_of_four_the_sna_f0511a.mp3
+
+narrator_052 [opt]
+How do you want to handle it?
+  -> assets/audio/narrator/how_do_you_want_to_handle_it_58789c.mp3
+
+narrator_053 [opt]
+Your ballot: what goes first?
+  -> assets/audio/narrator/your_ballot_what_goes_first_f05322.mp3
+
+narrator_054 [opt]
+Your ballot: what goes second?
+  -> assets/audio/narrator/your_ballot_what_goes_second_43f439.mp3
+
+narrator_055 [opt]
+Your ballot: what goes third?
+  -> assets/audio/narrator/your_ballot_what_goes_third_9671fa.mp3
+
+narrator_056
+Adam folds his ballot so Emma can't see it. They open them together.
+  -> assets/audio/narrator/adam_folds_his_ballot_so_emma_can_t_see_it_t_8cb5c6.mp3
+
+narrator_057
+Adam's handwriting: milk, bread, eggs, rice, dish soap. 'ESSENTIALS FIRST!!' is underlined twice.
+  -> assets/audio/narrator/adam_s_handwriting_milk_bread_eggs_rice_dish_483a21.mp3
+
+narrator_058
+Below, in smaller letters: 'candles (the good ones?)... the good pasta... ribbon??'
+  -> assets/audio/narrator/below_in_smaller_letters_candles_the_good_on_99b2c5.mp3
+
+===== Sunday - The surprise =====
+
+narrator_059 [opt]
+(You lean toward a quiet night in.)
+  -> assets/audio/narrator/you_lean_toward_a_quiet_night_in_fea086.mp3
+
+narrator_060 [opt]
+Your plan for tonight? (You lean toward a quiet night in.)
+  -> assets/audio/narrator/your_plan_for_tonight_you_lean_toward_a_quie_37327f.mp3
+
+narrator_061 [opt]
+(You're pretty sure he wants a quiet night in.)
+  -> assets/audio/narrator/you_re_pretty_sure_he_wants_a_quiet_night_in_1c7808.mp3
+
+narrator_062 [opt]
+Your plan for tonight? (You're pretty sure he wants a quiet night in.)
+  -> assets/audio/narrator/your_plan_for_tonight_you_re_pretty_sure_he_61ce70.mp3
+
+narrator_063 [opt]
+Which question?
+  -> assets/audio/narrator/which_question_902ef3.mp3
+
+narrator_064 [opt]
+What do you think it is?
+  -> assets/audio/narrator/what_do_you_think_it_is_fecc97.mp3
+
+narrator_065 [opt]
+What do you bring up?
+  -> assets/audio/narrator/what_do_you_bring_up_6ab4a3.mp3
+
+===== Sunday - The finale =====
+
+narrator_066 [opt]
+What do you say?
+  -> assets/audio/narrator/what_do_you_say_d92d57.mp3
+
+narrator_067
+Emma says not yet. Adam says not yet.
+  -> assets/audio/narrator/emma_says_not_yet_adam_says_not_yet_e0c90a.mp3
+
+narrator_068 [opt]
+Who gets the corner?
+  -> assets/audio/narrator/who_gets_the_corner_75b282.mp3
+
+narrator_069
+Candles on the table. The good pasta. And in Adam's hands, a small wooden box tied with a ribbon.
+  -> assets/audio/narrator/candles_on_the_table_the_good_pasta_and_in_a_91aec8.mp3
+
+narrator_070
+Emma says not yet. Adam says yes.
+  -> assets/audio/narrator/emma_says_not_yet_adam_says_yes_24fe8b.mp3
+
+narrator_071
+Emma says yes. Adam says yes.
+  -> assets/audio/narrator/emma_says_yes_adam_says_yes_02ab26.mp3
+
+narrator_072
+A very serious argument about a very small corner. A lamp is involved.
+  -> assets/audio/narrator/a_very_serious_argument_about_a_very_small_c_aaa65c.mp3
+
+narrator_073
+Emma says yes. Adam says not yet.
+  -> assets/audio/narrator/emma_says_yes_adam_says_not_yet_2bc298.mp3

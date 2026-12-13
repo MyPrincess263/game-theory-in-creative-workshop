@@ -1,0 +1,206 @@
+{
+ "state": {
+  "stats": {
+   "emma": {
+    "love": 66.0,
+    "trust": 57.0,
+    "mood": 70.0
+   },
+   "adam": {
+    "love": 66.0,
+    "trust": 57.0,
+    "mood": 79.0
+   }
+  },
+  "flags": [
+   "couch_done",
+   "deco_popcorn",
+   "movie_done",
+   "remote_done",
+   "thermostat_done"
+  ],
+  "unlocked": [
+   "kitchen",
+   "living_room"
+  ],
+  "history": [
+   {
+    "scenario": "thermostat",
+    "emma": "halfway",
+    "adam": "up"
+   },
+   {
+    "scenario": "couch",
+    "round": 1,
+    "emma": "tv",
+    "adam": "tv"
+   },
+   {
+    "scenario": "movie",
+    "round": 1,
+    "emma": "movie",
+    "adam": "movie"
+   },
+   {
+    "scenario": "remote",
+    "round": 1,
+    "emma": "left",
+    "adam": "right"
+   },
+   {
+    "scenario": "remote",
+    "round": 2,
+    "emma": "right",
+    "adam": "right"
+   },
+   {
+    "scenario": "remote",
+    "round": 3,
+    "emma": "right",
+    "adam": "right"
+   },
+   {
+    "scenario": "remote",
+    "round": 4,
+    "emma": "left",
+    "adam": "right"
+   },
+   {
+    "scenario": "remote",
+    "round": 5,
+    "emma": "right",
+    "adam": "left"
+   }
+  ],
+  "outcomes": {
+   "thermostat": {
+    "emma": "halfway",
+    "adam": "up",
+    "payoff": [
+     2,
+     4
+    ],
+    "temp": 22
+   },
+   "couch": {
+    "final": "tv",
+    "rounds": 1,
+    "payoff": [
+     3,
+     4
+    ]
+   },
+   "movie": {
+    "final": "movie",
+    "rounds": 1,
+    "payoff": [
+     3,
+     4
+    ]
+   },
+   "remote": {
+    "emma_picks": [
+     "left",
+     "right",
+     "right",
+     "left",
+     "right"
+    ],
+    "adam_guesses": [
+     "right",
+     "right",
+     "right",
+     "right",
+     "left"
+    ],
+    "emma_pts": 3,
+    "adam_pts": 2,
+    "coins": 1,
+    "winner": "emma",
+    "payoff": [
+     1,
+     -1
+    ]
+   }
+  },
+  "story": {
+   "day": 1,
+   "facts": [
+    "movies"
+   ],
+   "clues": [],
+   "memories": [],
+   "counters": {
+    "movie_picks": 1,
+    "compromises": 0,
+    "used_coin": 1
+   },
+   "notes": [
+    "visitor_done"
+   ],
+   "choices": {
+    "thermo_line": 1,
+    "visitor": 1,
+    "plant": 1
+   },
+   "signals": {},
+   "journal": [
+    {
+     "key": "fri_arrive",
+     "day": 0,
+     "text": "First evening in our own place. Boxes everywhere, and Adam is cold."
+    },
+    {
+     "key": "fri_thermo",
+     "day": 0,
+     "text": "I met Adam halfway at 20. He kept walking to 22. Smug, but warm."
+    },
+    {
+     "key": "fri_couch",
+     "day": 0,
+     "text": "The couch faces the TV. Movie nights are officially a thing."
+    },
+    {
+     "key": "fri_movie",
+     "day": 0,
+     "text": "We picked a movie. Adam held the popcorn like a trophy."
+    },
+    {
+     "key": "fri_remote",
+     "day": 0,
+     "text": "I won the remote war. Adam is planning revenge."
+    },
+    {
+     "key": "fri_visitor",
+     "day": 0,
+     "text": "The neighbor wanted our drill. We said no, politely. Adam looked relieved."
+    },
+    {
+     "key": "sat_plant",
+     "day": 1,
+     "text": "Adam broke Gerald while moving furniture. We still need to replant him."
+    }
+   ]
+  }
+ },
+ "world": {
+  "couch": "tv",
+  "plant": "broken",
+  "boxes": "1",
+  "dishes": "dirty",
+  "temp": 22,
+  "time": "morning"
+ },
+ "chars": {
+  "emma": [
+   250,
+   300
+  ],
+  "adam": [
+   312,
+   150
+  ]
+ },
+ "flav": {},
+ "version": 1
+}

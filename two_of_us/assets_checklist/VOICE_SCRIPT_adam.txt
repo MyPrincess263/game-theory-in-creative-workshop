@@ -1,0 +1,973 @@
+VOICE SCRIPT - ADAM - 236 lines
+Generate each line, save it as the file shown on the right. Same order as the story.
+[opt] = narrator choice prompt, optional (the game stays silent if the file is missing).
+
+===== Friday - Arrival =====
+
+adam_001  (happy, smiling)
+That's it. Last box. We're officially homeowners!
+  -> assets/audio/adam/that_s_it_last_box_we_re_officially_homeowne_f5d04a.mp3
+
+adam_002  (sad / deflated)
+Speaking of arguments... WHY IS IT SO COLD IN HERE?
+  -> assets/audio/adam/speaking_of_arguments_why_is_it_so_cold_in_h_decd04.mp3
+
+adam_003  (sad / deflated)
+And I've suffered for thirty seconds.
+  -> assets/audio/adam/and_i_ve_suffered_for_thirty_seconds_3ae2d6.mp3
+
+adam_004  (sad / deflated)
+A very nice, cold hotel, and 40 forks. Is the heating on strike or something..
+  -> assets/audio/adam/a_very_nice_cold_hotel_and_40_forks_is_the_h_1a2095.mp3
+
+===== Friday - The thermostat =====
+
+adam_005  (sad / deflated)
+Emma. We need to talk.
+  -> assets/audio/adam/emma_we_need_to_talk_906850.mp3
+
+adam_006  (sad / deflated)
+The thermostat. It's attacking me.
+  -> assets/audio/adam/the_thermostat_it_s_attacking_me_e02788.mp3
+
+adam_007  (sad / deflated)
+A machine with a personal grudge.
+  -> assets/audio/adam/a_machine_with_a_personal_grudge_f3885a.mp3
+
+adam_008  (sad / deflated)
+18 degrees?! That's refrigerator territory!
+  -> assets/audio/adam/18_degrees_that_s_refrigerator_territory_2c9312.mp3
+
+adam_009
+Fine. The dial decides. On three. And NO cheating.
+  -> assets/audio/adam/fine_the_dial_decides_on_three_and_no_cheati_feeacc.mp3
+
+adam_010  (surprised, startled)
+You pulled it down twice. I counted.
+  -> assets/audio/adam/you_pulled_it_down_twice_i_counted_61f939.mp3
+
+adam_011
+Okay. Next problem: the couch is still in its plastic. Where does it even go?
+  -> assets/audio/adam/okay_next_problem_the_couch_is_still_in_its_f215dd.mp3
+
+adam_012  (surprised, startled)
+Perfect?! My toes have officially resigned.
+  -> assets/audio/adam/perfect_my_toes_have_officially_resigned_126446.mp3
+
+adam_013  (sad / deflated)
+I'm already wearing a sweater! It's fighting for its life.
+  -> assets/audio/adam/i_m_already_wearing_a_sweater_it_s_fighting_96a0ec.mp3
+
+adam_014  (happy, smiling)
+I heard 'start at 20'. Then I went to 22.
+  -> assets/audio/adam/i_heard_start_at_20_then_i_went_to_22_8cfa30.mp3
+
+adam_015  (happy, smiling)
+20 degrees and a blanket. Did we just... agree? Narrator, are you seeing this?
+  -> assets/audio/adam/20_degrees_and_a_blanket_did_we_just_agree_n_5a3b68.mp3
+
+adam_016  (shy, flustered, warm)
+Fine. 18. I'm putting on the Sweater of Shame.
+  -> assets/audio/adam/fine_18_i_m_putting_on_the_sweater_of_shame_58928c.mp3
+
+===== Friday - The couch =====
+
+adam_017
+It's beautiful. It's comfortable. It's going to ruin our relationship.
+  -> assets/audio/adam/it_s_beautiful_it_s_comfortable_it_s_going_t_90d673.mp3
+
+adam_018  (surprised, startled)
+Where does it face? This is a BIG decision.
+  -> assets/audio/adam/where_does_it_face_this_is_a_big_decision_2d1021.mp3
+
+adam_019  (surprised, startled)
+The TV, Emma. I didn't buy a couch to watch the wall.
+  -> assets/audio/adam/the_tv_emma_i_didn_t_buy_a_couch_to_watch_th_d40a08.mp3
+
+adam_020
+I'm not losing. I'm negotiating with furniture.
+  -> assets/audio/adam/i_m_not_losing_i_m_negotiating_with_furnitur_bcd94b.mp3
+
+adam_021
+One more try. On three. And no betrayal this time.
+  -> assets/audio/adam/one_more_try_on_three_and_no_betrayal_this_t_a11694.mp3
+
+adam_022
+Okay. Let's pick at the same time, for real this time.
+  -> assets/audio/adam/okay_let_s_pick_at_the_same_time_for_real_th_500ef0.mp3
+
+adam_023  (happy, smiling)
+Deal. And a snack table. Non-negotiable.
+  -> assets/audio/adam/deal_and_a_snack_table_non_negotiable_5ad5a4.mp3
+
+adam_024  (happy, smiling)
+Okay, the kitchen door is open. A kitchen! Real, working, slightly empty.
+  -> assets/audio/adam/okay_the_kitchen_door_is_open_a_kitchen_real_a7656f.mp3
+
+adam_025  (happy, smiling)
+Now we can sit down properly. I bought popcorn, by the way.
+  -> assets/audio/adam/now_we_can_sit_down_properly_i_bought_popcor_291deb.mp3
+
+adam_026  (shy, flustered, warm)
+Beautiful. If I squint, I can almost see the TV in the glass.
+  -> assets/audio/adam/beautiful_if_i_squint_i_can_almost_see_the_t_a7b972.mp3
+
+adam_027  (happy, smiling)
+Honestly? TV. But I'm flexible. Tell me where to push and I'll push.
+  -> assets/audio/adam/honestly_tv_but_i_m_flexible_tell_me_where_t_6f5435.mp3
+
+adam_028
+We should charge people to look at it.
+  -> assets/audio/adam/we_should_charge_people_to_look_at_it_2d9677.mp3
+
+===== Friday - Movie night =====
+
+adam_029  (happy, smiling)
+I bought popcorn. Please tell me we're watching a movie. Three dollars are gone..
+  -> assets/audio/adam/i_bought_popcorn_please_tell_me_we_re_watchi_a5b2a4.mp3
+
+adam_030  (surprised, startled)
+You know what? We really need to agree on something in this apartment.
+  -> assets/audio/adam/you_know_what_we_really_need_to_agree_on_som_a47460.mp3
+
+adam_031  (happy, smiling)
+Deal. Scoot over, you're hogging the popcorn.
+  -> assets/audio/adam/deal_scoot_over_you_re_hogging_the_popcorn_42c5c3.mp3
+
+adam_032  (happy, smiling)
+Honestly? Movie nights are my favorite thing. Even the bad ones.
+  -> assets/audio/adam/honestly_movie_nights_are_my_favorite_thing_672826.mp3
+
+adam_033  (shy, flustered, warm)
+Board game?! Okay... but I'm warning you, I take this seriously.
+  -> assets/audio/adam/board_game_okay_but_i_m_warning_you_i_take_t_6ef50c.mp3
+
+adam_034  (surprised, startled)
+We are two grown adults pointing snacks at each other like it's a duel. Narrator, say something.
+  -> assets/audio/adam/we_are_two_grown_adults_pointing_snacks_at_e_d84a05.mp3
+
+adam_035  (happy, smiling)
+Movie. Popcorn's already in the bowl. But I'll play if you're really set on it.
+  -> assets/audio/adam/movie_popcorn_s_already_in_the_bowl_but_i_ll_100bde.mp3
+
+adam_036  (surprised, startled)
+On a Friday night? Queues, crowds, someone's phone lighting up?
+  -> assets/audio/adam/on_a_friday_night_queues_crowds_someone_s_ph_a21441.mp3
+
+adam_037
+I don't really feel like going somewhere crowded tonight. Quiet night in. That's my whole plan.
+  -> assets/audio/adam/i_don_t_really_feel_like_going_somewhere_cro_49ea89.mp3
+
+adam_038  (shy, flustered, warm)
+Okay. Two trailers and one very confusing round of the board game. Compromise?
+  -> assets/audio/adam/okay_two_trailers_and_one_very_confusing_rou_e1372b.mp3
+
+===== Friday - The remote =====
+
+adam_039
+Okay, but who picks WHAT we watch? There's only one remote.
+  -> assets/audio/adam/okay_but_who_picks_what_we_watch_there_s_onl_fb0874.mp3
+
+adam_040  (happy, smiling)
+If I find it, I choose. If not, you do. Deal.
+  -> assets/audio/adam/if_i_find_it_i_choose_if_not_you_do_deal_242eef.mp3
+
+adam_041  (happy, smiling)
+Found it!Ha! HA!
+  -> assets/audio/adam/found_it_ha_ha_cfa2f1.mp3
+
+adam_042
+Hmm. You're hard to read. I'll try something different this time.
+  -> assets/audio/adam/hmm_you_re_hard_to_read_i_ll_try_something_d_cd83d5.mp3
+
+adam_043  (surprised, startled)
+Empty?! But you always...
+  -> assets/audio/adam/empty_but_you_always_b596a6.mp3
+
+adam_044
+Hmm. I think I know where you like to hide things.
+  -> assets/audio/adam/hmm_i_think_i_know_where_you_like_to_hide_th_0c3356.mp3
+
+adam_045  (happy, smiling)
+3 to 1. I choose! Something with robots.
+  -> assets/audio/adam/3_to_1_i_choose_something_with_robots_f9d730.mp3
+
+adam_046  (happy, smiling)
+Okay, that's enough democracy for one night. Ask me when you want to call it a night.
+  -> assets/audio/adam/okay_that_s_enough_democracy_for_one_night_a_a5b8ae.mp3
+
+adam_047  (surprised, startled)
+Nothing! Where is it?
+  -> assets/audio/adam/nothing_where_is_it_66832a.mp3
+
+adam_048  (happy, smiling)
+Again? I knew you were going to choose that.
+  -> assets/audio/adam/again_i_knew_you_were_going_to_choose_that_246d22.mp3
+
+adam_049  (happy, smiling)
+3 to 2. I choose! Something with robots.
+  -> assets/audio/adam/3_to_2_i_choose_something_with_robots_2ae929.mp3
+
+adam_050  (shy, flustered, warm)
+Fine. But I'm picking the next one. And the snacks.
+  -> assets/audio/adam/fine_but_i_m_picking_the_next_one_and_the_sn_8225c9.mp3
+
+adam_051  (happy, smiling)
+3 to 0. I choose! Something with robots.
+  -> assets/audio/adam/3_to_0_i_choose_something_with_robots_67c0f8.mp3
+
+adam_052
+You're getting very predictable.
+  -> assets/audio/adam/you_re_getting_very_predictable_c25c39.mp3
+
+===== Conversations with Adam (any day) =====
+
+adam_053  (happy, smiling)
+Hey. What's up?
+  -> assets/audio/adam/hey_what_s_up_bdb04b.mp3
+
+adam_054  (happy, smiling)
+Sure. Tomorrow is another decision-filled day.
+  -> assets/audio/adam/sure_tomorrow_is_another_decision_filled_day_0d1b67.mp3
+
+adam_055  (happy, smiling)
+Oh, you're here. Coffee? I'm still figuring out the machine.
+  -> assets/audio/adam/oh_you_re_here_coffee_i_m_still_figuring_out_ae1e11.mp3
+
+adam_056
+Hold on - I can't think in this cold. Thermostat first?
+  -> assets/audio/adam/hold_on_i_can_t_think_in_this_cold_thermosta_2807f6.mp3
+
+adam_057
+I don't really feel like going anywhere crowded tonight. Is that weird?
+  -> assets/audio/adam/i_don_t_really_feel_like_going_anywhere_crow_1b255a.mp3
+
+adam_058
+I looked at our account. Groceries are going to be tight this week.
+  -> assets/audio/adam/i_looked_at_our_account_groceries_are_going_b321a1.mp3
+
+adam_059
+Keep Sunday evening free. For reasons. Don't ask.
+  -> assets/audio/adam/keep_sunday_evening_free_for_reasons_don_t_a_8b57d7.mp3
+
+adam_060
+You know what? I could watch a movie with you every night.
+  -> assets/audio/adam/you_know_what_i_could_watch_a_movie_with_you_95fe82.mp3
+
+adam_061
+Especially the bad ones.
+  -> assets/audio/adam/especially_the_bad_ones_8a7ae5.mp3
+
+adam_062
+Oh! Hi! I wasn't doing anything suspicious.
+  -> assets/audio/adam/oh_hi_i_wasn_t_doing_anything_suspicious_cf74d4.mp3
+
+adam_063
+Good. Because my face is innocent and my phone is private.
+  -> assets/audio/adam/good_because_my_face_is_innocent_and_my_phon_52f406.mp3
+
+adam_064
+Oh, you're here. Can you help me with something? ...Kidding. Mostly.
+  -> assets/audio/adam/oh_you_re_here_can_you_help_me_with_somethin_e87a13.mp3
+
+adam_065
+Oh! Hi. Nothing to see in here. Just... kitchen things.
+  -> assets/audio/adam/oh_hi_nothing_to_see_in_here_just_kitchen_th_395249.mp3
+
+adam_066
+Movie night? Or are we going to argue about the board game again?
+  -> assets/audio/adam/movie_night_or_are_we_going_to_argue_about_t_ce0018.mp3
+
+adam_067
+Look at this kitchen. Clean. Beautiful. We are functioning adults.
+  -> assets/audio/adam/look_at_this_kitchen_clean_beautiful_we_are_d7b9ef.mp3
+
+adam_068
+The sink and I are no longer on speaking terms.
+  -> assets/audio/adam/the_sink_and_i_are_no_longer_on_speaking_ter_1c17fb.mp3
+
+adam_069
+It looked at me. I looked at it. Nobody moved.
+  -> assets/audio/adam/it_looked_at_me_i_looked_at_it_nobody_moved_57cde8.mp3
+
+adam_070
+Gerald is still lying down. I feel responsible.
+  -> assets/audio/adam/gerald_is_still_lying_down_i_feel_responsibl_d77f5b.mp3
+
+adam_071
+Gerald looks great. I'm very proud of us.
+  -> assets/audio/adam/gerald_looks_great_i_m_very_proud_of_us_cb7340.mp3
+
+adam_072
+Phew. I'll keep my quiet evenings, then.
+  -> assets/audio/adam/phew_i_ll_keep_my_quiet_evenings_then_83549a.mp3
+
+adam_073
+Maybe next weekend. Tonight my brain is full.
+  -> assets/audio/adam/maybe_next_weekend_tonight_my_brain_is_full_ca8298.mp3
+
+adam_074
+Great. We think alike.
+  -> assets/audio/adam/great_we_think_alike_192ba2.mp3
+
+adam_075
+That's the spirit.
+  -> assets/audio/adam/that_s_the_spirit_bbae56.mp3
+
+adam_076
+Essentials first. I like your thinking.
+  -> assets/audio/adam/essentials_first_i_like_your_thinking_b9a5ee.mp3
+
+adam_077
+Someone has to. It's my specialty.
+  -> assets/audio/adam/someone_has_to_it_s_my_specialty_01824e.mp3
+
+adam_078
+The... boring kind of reasons.
+  -> assets/audio/adam/the_boring_kind_of_reasons_6f913a.mp3
+
+adam_079
+Perfect. You're perfect.
+  -> assets/audio/adam/perfect_you_re_perfect_330ce2.mp3
+
+adam_080
+Good. Stay suspicious. It's good for you.
+  -> assets/audio/adam/good_stay_suspicious_it_s_good_for_you_f44918.mp3
+
+adam_081
+Honestly, I like this place.
+  -> assets/audio/adam/honestly_i_like_this_place_42df52.mp3
+
+adam_082
+I'm happy. That's all. That's the whole thing.
+  -> assets/audio/adam/i_m_happy_that_s_all_that_s_the_whole_thing_4e1ad4.mp3
+
+adam_083
+Want to do something dumb together?
+  -> assets/audio/adam/want_to_do_something_dumb_together_f6dd98.mp3
+
+adam_084
+chat
+  -> assets/audio/adam/chat_9df2aa.mp3
+
+adam_085
+Plan? What plan? There's no plan.
+  -> assets/audio/adam/plan_what_plan_there_s_no_plan_bef1d0.mp3
+
+adam_086
+I'm not telling. Ask again and I'll tell you less.
+  -> assets/audio/adam/i_m_not_telling_ask_again_and_i_ll_tell_you_bafd18.mp3
+
+adam_087
+You are relentless. I love and fear it.
+  -> assets/audio/adam/you_are_relentless_i_love_and_fear_it_69418a.mp3
+
+adam_088
+sunday_asks
+  -> assets/audio/adam/sunday_asks_a0a872.mp3
+
+adam_089
+Remember when we packed 'misc'? Eighty percent cables.
+  -> assets/audio/adam/remember_when_we_packed_misc_eighty_percent_d7e988.mp3
+
+adam_090
+That sock has seen more countries than we have.
+  -> assets/audio/adam/that_sock_has_seen_more_countries_than_we_ha_46b64b.mp3
+
+adam_091
+I tried to assemble the bookshelf yesterday.
+  -> assets/audio/adam/i_tried_to_assemble_the_bookshelf_yesterday_622bf7.mp3
+
+adam_092
+We now have a very expensive wooden rectangle.
+  -> assets/audio/adam/we_now_have_a_very_expensive_wooden_rectangl_df9e37.mp3
+
+adam_093
+I think the plant is judging me.
+  -> assets/audio/adam/i_think_the_plant_is_judging_me_733ecf.mp3
+
+adam_094
+Exactly. It doesn't even have a job and it's judging me.
+  -> assets/audio/adam/exactly_it_doesn_t_even_have_a_job_and_it_s_99e056.mp3
+
+adam_095
+Do you think we're good at being adults?
+  -> assets/audio/adam/do_you_think_we_re_good_at_being_adults_37063f.mp3
+
+adam_096
+We ate cereal for dinner yesterday. In the dark.
+  -> assets/audio/adam/we_ate_cereal_for_dinner_yesterday_in_the_da_dd2903.mp3
+
+adam_097
+I made a list of things we need to buy.
+  -> assets/audio/adam/i_made_a_list_of_things_we_need_to_buy_4ec65f.mp3
+
+adam_098
+Three pages. I may have included a boat.
+  -> assets/audio/adam/three_pages_i_may_have_included_a_boat_1e2426.mp3
+
+===== Exploring objects (any day) =====
+
+adam_099  (shy, flustered, warm)
+That's just a calendar. A completely normal calendar.
+  -> assets/audio/adam/that_s_just_a_calendar_a_completely_normal_c_a8aa0a.mp3
+
+adam_100  (surprised, startled)
+Wait... were you looking through my things?
+  -> assets/audio/adam/wait_were_you_looking_through_my_things_3953ec.mp3
+
+adam_101  (shy, flustered, warm)
+Not a secret! A... surprise-free zone.
+  -> assets/audio/adam/not_a_secret_a_surprise_free_zone_48eafd.mp3
+
+adam_102  (shy, flustered, warm)
+Nothing! Absolutely nothing. Go... do something else.
+  -> assets/audio/adam/nothing_absolutely_nothing_go_do_something_e_3d2cdd.mp3
+
+adam_103
+Or a bonfire. Depends who you ask.
+  -> assets/audio/adam/or_a_bonfire_depends_who_you_ask_3b5690.mp3
+
+adam_104  (happy, smiling)
+Those cookbooks have never been opened.
+  -> assets/audio/adam/those_cookbooks_have_never_been_opened_acb7be.mp3
+
+adam_105
+right, great view. Of a man across the street eating cereal.
+  -> assets/audio/adam/right_great_view_of_a_man_across_the_street_c03361.mp3
+
+adam_106  (shy, flustered, warm)
+The remote is on the sofa. Where it always is.
+  -> assets/audio/adam/the_remote_is_on_the_sofa_where_it_always_is_43f803.mp3
+
+adam_107
+I found my old school ID. I look like a startled owl.
+  -> assets/audio/adam/i_found_my_old_school_id_i_look_like_a_start_5bfed1.mp3
+
+===== Object comments (any day) =====
+
+adam_108  (happy, smiling)
+Leftovers! Tomorrow's lunch is solved.
+  -> assets/audio/adam/leftovers_tomorrow_s_lunch_is_solved_2a4e3b.mp3
+
+adam_109
+Don't touch the cables. They're organized. In a way only I understand.
+  -> assets/audio/adam/don_t_touch_the_cables_they_re_organized_in_043359.mp3
+
+adam_110
+We own four cookbooks and zero recipes we've actually cooked.
+  -> assets/audio/adam/we_own_four_cookbooks_and_zero_recipes_we_ve_8b60f0.mp3
+
+adam_111
+Is it supposed to lean like that? Gerald seems tired.
+  -> assets/audio/adam/is_it_supposed_to_lean_like_that_gerald_seem_bdeff1.mp3
+
+adam_112
+I found the box with the cables. And 14 more cables.
+  -> assets/audio/adam/i_found_the_box_with_the_cables_and_14_more_cdfd60.mp3
+
+adam_113
+I can make exactly two meals on it. Pasta, and also pasta.
+  -> assets/audio/adam/i_can_make_exactly_two_meals_on_it_pasta_and_805fa7.mp3
+
+adam_114
+This table has a wobble. I'm calling it 'character'.
+  -> assets/audio/adam/this_table_has_a_wobble_i_m_calling_it_chara_47eebe.mp3
+
+adam_115
+Best seat in the house. Facing the TV, as the ancient prophecy said.
+  -> assets/audio/adam/best_seat_in_the_house_facing_the_tv_as_the_61be8e.mp3
+
+adam_116
+We'll deal with the dishes tomorrow. Probably.
+  -> assets/audio/adam/we_ll_deal_with_the_dishes_tomorrow_probably_e19842.mp3
+
+adam_117
+Comfy. Don't talk to me about the angle.
+  -> assets/audio/adam/comfy_don_t_talk_to_me_about_the_angle_d7be74.mp3
+
+===== Night events and day changes =====
+
+adam_118  (surprised, startled)
+Was that... the door?
+  -> assets/audio/adam/was_that_the_door_ec3a96.mp3
+
+adam_119  (surprised, startled)
+I just unpacked the toolbox. I'm not giving away my drill on night one.
+  -> assets/audio/adam/i_just_unpacked_the_toolbox_i_m_not_giving_a_1d86a9.mp3
+
+adam_120  (sad / deflated)
+My drill... my beautiful drill.
+  -> assets/audio/adam/my_drill_my_beautiful_drill_7e9125.mp3
+
+adam_121  (surprised, startled)
+Gerald! No, no, no. I was just moving the shelf!
+  -> assets/audio/adam/gerald_no_no_no_i_was_just_moving_the_shelf_35e3fa.mp3
+
+adam_122  (happy, smiling)
+Together? Okay. Gloves on. Gerald deserves a team.
+  -> assets/audio/adam/together_okay_gloves_on_gerald_deserves_a_te_a2089a.mp3
+
+adam_123  (shy, flustered, warm)
+He stays like that until we repair him. I'm... not great with soil.
+  -> assets/audio/adam/he_stays_like_that_until_we_repair_him_i_m_n_1ec529.mp3
+
+adam_124
+Sorry about Gerald. Okay! Today is chores and groceries. Teamwork?
+  -> assets/audio/adam/sorry_about_gerald_okay_today_is_chores_and_f43a4e.mp3
+
+adam_125  (surprised, startled)
+Okay. Nobody panic. Who's panicking?
+  -> assets/audio/adam/okay_nobody_panic_who_s_panicking_be95c6.mp3
+
+adam_126  (surprised, startled)
+Flipped the wrong switch. The fridge just screamed.
+  -> assets/audio/adam/flipped_the_wrong_switch_the_fridge_just_scr_9f8874.mp3
+
+adam_127  (shy, flustered, warm)
+Honestly? This is my favorite kind of evening. No plans, no crowds. Just us.
+  -> assets/audio/adam/honestly_this_is_my_favorite_kind_of_evening_6a8229.mp3
+
+adam_128  (shy, flustered, warm)
+Good morning! Big day. I'm... doing things. Quietly.
+  -> assets/audio/adam/good_morning_big_day_i_m_doing_things_quietl_45b6d2.mp3
+
+adam_129
+Emma -
+  -> assets/audio/adam/emma_f77f9e.mp3
+
+adam_130
+I've walked past this building for three years. It's on the street where we had our first date.
+  -> assets/audio/adam/i_ve_walked_past_this_building_for_three_yea_94099a.mp3
+
+adam_131
+I told myself that if I ever found a place here, I'd ask you to share it.
+  -> assets/audio/adam/i_told_myself_that_if_i_ever_found_a_place_h_869c76.mp3
+
+adam_132
+I keep writing something for Sunday and tearing it up. I'm better at gestures than speeches.
+  -> assets/audio/adam/i_keep_writing_something_for_sunday_and_tear_7d1f3a.mp3
+
+adam_133
+Whatever happens, I just want this place to feel like ours.
+  -> assets/audio/adam/whatever_happens_i_just_want_this_place_to_f_07c39e.mp3
+
+adam_134  (happy, smiling)
+Okay. Story. Once upon a time there was a thermostat...
+  -> assets/audio/adam/okay_story_once_upon_a_time_there_was_a_ther_89282b.mp3
+
+adam_135  (shy, flustered, warm)
+Thank you. I felt terrible for about four seconds.
+  -> assets/audio/adam/thank_you_i_felt_terrible_for_about_four_sec_a0b59d.mp3
+
+adam_136  (shy, flustered, warm)
+We should keep those candles. For emergencies.
+  -> assets/audio/adam/we_should_keep_those_candles_for_emergencies_c8ee2b.mp3
+
+adam_137  (shy, flustered, warm)
+They can see the lights. We live here. We can't hide.
+  -> assets/audio/adam/they_can_see_the_lights_we_live_here_we_can_1f28b7.mp3
+
+adam_138  (happy, smiling)
+See? We can do polite and firm.
+  -> assets/audio/adam/see_we_can_do_polite_and_firm_d47951.mp3
+
+adam_139  (sad / deflated)
+I know. I'm a plant murderer. I'll live with it.
+  -> assets/audio/adam/i_know_i_m_a_plant_murderer_i_ll_live_with_i_57943e.mp3
+
+adam_140  (happy, smiling)
+Cookies. Okay. That's a fair trade.
+  -> assets/audio/adam/cookies_okay_that_s_a_fair_trade_35815f.mp3
+
+===== Saturday - The dishes =====
+
+adam_141  (surprised, startled)
+Okay... the kitchen is becoming a situation.
+  -> assets/audio/adam/okay_the_kitchen_is_becoming_a_situation_6ad067.mp3
+
+adam_142  (surprised, startled)
+A FEW PLATES?! There's a civilization forming in that sink.
+  -> assets/audio/adam/a_few_plates_there_s_a_civilization_forming_0a984f.mp3
+
+adam_143  (shy, flustered, warm)
+I'll take care of the dishes tomorrow.
+  -> assets/audio/adam/i_ll_take_care_of_the_dishes_tomorrow_1047dd.mp3
+
+adam_144  (happy, smiling)
+Really? I love you. And I love teamwork.
+  -> assets/audio/adam/really_i_love_you_and_i_love_teamwork_84222b.mp3
+
+adam_145  (surprised, startled)
+Interesting. Very interesting. I'm just... noting it.
+  -> assets/audio/adam/interesting_very_interesting_i_m_just_noting_adcdf3.mp3
+
+adam_146
+You said you'd help. I'm just... remembering that.
+  -> assets/audio/adam/you_said_you_d_help_i_m_just_remembering_tha_5bcba0.mp3
+
+adam_147
+The dishes are multiplying. I think they're having babies.
+  -> assets/audio/adam/the_dishes_are_multiplying_i_think_they_re_h_0e3114.mp3
+
+adam_148  (shy, flustered, warm)
+I was going to help! I just needed to... emotionally prepare.
+  -> assets/audio/adam/i_was_going_to_help_i_just_needed_to_emotion_467e92.mp3
+
+adam_149
+It wasn't perfect. But I'd like us to split these things, you know? Even when it's boring.
+  -> assets/audio/adam/it_wasn_t_perfect_but_i_d_like_us_to_split_t_8d5726.mp3
+
+adam_150  (happy, smiling)
+Last box is gone, too. The apartment is starting to look like a real home.
+  -> assets/audio/adam/last_box_is_gone_too_the_apartment_is_starti_ecb43e.mp3
+
+adam_151  (happy, smiling)
+Together. Tomorrow. I'll even wear my special dishwashing outfit.
+  -> assets/audio/adam/together_tomorrow_i_ll_even_wear_my_special_c000d7.mp3
+
+adam_152  (surprised, startled)
+Wait... didn't we say we'd do this together?
+  -> assets/audio/adam/wait_didn_t_we_say_we_d_do_this_together_e5cde0.mp3
+
+adam_153  (happy, smiling)
+Look at us! Two adults! Cleaning! Society is healing!
+  -> assets/audio/adam/look_at_us_two_adults_cleaning_society_is_he_7a397d.mp3
+
+adam_154  (happy, smiling)
+You've really been pulling your weight. I noticed.
+  -> assets/audio/adam/you_ve_really_been_pulling_your_weight_i_not_e938a3.mp3
+
+adam_155  (happy, smiling)
+You know what I like about this? We just... share it. It feels like home.
+  -> assets/audio/adam/you_know_what_i_like_about_this_we_just_shar_88a788.mp3
+
+adam_156  (surprised, startled)
+Me? I thought YOU had it! I've been emotionally supporting the plates.
+  -> assets/audio/adam/me_i_thought_you_had_it_i_ve_been_emotionall_021783.mp3
+
+adam_157
+I'm not keeping score. I'm just writing everything down for legal purposes.
+  -> assets/audio/adam/i_m_not_keeping_score_i_m_just_writing_every_d9ec69.mp3
+
+adam_158  (surprised, startled)
+I think that plate just moved. I'm calling a scientist.
+  -> assets/audio/adam/i_think_that_plate_just_moved_i_m_calling_a_6c933e.mp3
+
+adam_159  (sad / deflated)
+Okay. Honestly? I'd really like us to share this stuff. It matters to me.
+  -> assets/audio/adam/okay_honestly_i_d_really_like_us_to_share_th_111f2e.mp3
+
+===== Saturday - The groceries =====
+
+adam_160
+We should buy the essentials first.
+  -> assets/audio/adam/we_should_buy_the_essentials_first_8ff8a6.mp3
+
+adam_161  (surprised, startled)
+We have a budget, Emma.
+  -> assets/audio/adam/we_have_a_budget_emma_0eeb00.mp3
+
+adam_162  (sad / deflated)
+Our bank account is currently crying.
+  -> assets/audio/adam/our_bank_account_is_currently_crying_86d1ad.mp3
+
+adam_163
+Tally: the essentials and home basics.
+  -> assets/audio/adam/tally_the_essentials_and_home_basics_fa6fc8.mp3
+
+adam_164  (shy, flustered, warm)
+I'll buy you some next time. Please stop looking at me like that.
+  -> assets/audio/adam/i_ll_buy_you_some_next_time_please_stop_look_6f3231.mp3
+
+adam_165  (shy, flustered, warm)
+Wait, I need to grab one more thing. Alone. Don't look in the bag.
+  -> assets/audio/adam/wait_i_need_to_grab_one_more_thing_alone_don_38674d.mp3
+
+adam_166
+Let's call it a night when you're ready. Just tell me.
+  -> assets/audio/adam/let_s_call_it_a_night_when_you_re_ready_just_fd3c83.mp3
+
+adam_167
+Tally: the essentials and fresh food.
+  -> assets/audio/adam/tally_the_essentials_and_fresh_food_667994.mp3
+
+adam_168  (happy, smiling)
+Don't get carried away. We still have unpacked boxes.
+  -> assets/audio/adam/don_t_get_carried_away_we_still_have_unpacke_c75478.mp3
+
+adam_169  (sad / deflated)
+Honestly? The essentials. I looked at the account and... it's tight.
+  -> assets/audio/adam/honestly_the_essentials_i_looked_at_the_acco_39466c.mp3
+
+adam_170
+Tally: the essentials and weekend treats.
+  -> assets/audio/adam/tally_the_essentials_and_weekend_treats_6af1fb.mp3
+
+adam_171  (shy, flustered, warm)
+It's biscuits, Emma. Please remain calm.
+  -> assets/audio/adam/it_s_biscuits_emma_please_remain_calm_fb0736.mp3
+
+adam_172
+Tally: home basics and the essentials.
+  -> assets/audio/adam/tally_home_basics_and_the_essentials_59f341.mp3
+
+adam_173
+Tally: home basics and fresh food.
+  -> assets/audio/adam/tally_home_basics_and_fresh_food_42c220.mp3
+
+adam_174  (surprised, startled)
+NO ESSENTIALS?! What are we eating? Decorative candles?!
+  -> assets/audio/adam/no_essentials_what_are_we_eating_decorative_a4e0b4.mp3
+
+adam_175
+Tally: fresh food and the essentials.
+  -> assets/audio/adam/tally_fresh_food_and_the_essentials_86fa43.mp3
+
+===== Sunday - The surprise =====
+
+adam_176  (surprised, startled)
+OH! Hello! Fancy seeing you here!
+  -> assets/audio/adam/oh_hello_fancy_seeing_you_here_951350.mp3
+
+adam_177  (shy, flustered, warm)
+Right. Yes. Very normal. Extremely normal.
+  -> assets/audio/adam/right_yes_very_normal_extremely_normal_f47a00.mp3
+
+adam_178  (surprised, startled)
+I like tables. They're... horizontal.
+  -> assets/audio/adam/i_like_tables_they_re_horizontal_00f7ec.mp3
+
+adam_179  (surprised, startled)
+A restaurant? On a Sunday? With... people?!
+  -> assets/audio/adam/a_restaurant_on_a_sunday_with_people_eada95.mp3
+
+adam_180  (shy, flustered, warm)
+Let me call. ...Oh no, fully booked. What a pity. Home it is!
+  -> assets/audio/adam/let_me_call_oh_no_fully_booked_what_a_pity_h_fea49c.mp3
+
+adam_181  (happy, smiling)
+Give me a few minutes. Meet me at the dining table.
+  -> assets/audio/adam/give_me_a_few_minutes_meet_me_at_the_dining_db4999.mp3
+
+adam_182  (shy, flustered, warm)
+...Warmer.
+  -> assets/audio/adam/warmer_96fa87.mp3
+
+adam_183  (surprised, startled)
+Colder. Much colder. Crowds are not on the menu.
+  -> assets/audio/adam/colder_much_colder_crowds_are_not_on_the_men_fc5dfd.mp3
+
+adam_184  (happy, smiling)
+Wear something comfortable. Maybe... slightly nice comfortable.
+  -> assets/audio/adam/wear_something_comfortable_maybe_slightly_ni_e4915d.mp3
+
+adam_185  (shy, flustered, warm)
+Plans? No plans. Just me, my mysterious behavior and absolutely no suspicious ingredients.
+  -> assets/audio/adam/plans_no_plans_just_me_my_mysterious_behavio_5f83f9.mp3
+
+adam_186  (happy, smiling)
+Good. Keep it that way.
+  -> assets/audio/adam/good_keep_it_that_way_f786e7.mp3
+
+adam_187  (surprised, startled)
+Crowded? No. Absolutely not. Nobody else. Well... hardly anybody.
+  -> assets/audio/adam/crowded_no_absolutely_not_nobody_else_well_h_5c6744.mp3
+
+adam_188  (happy, smiling)
+Home. Yes. Perfect! ...I mean, sure, if that's what you want.
+  -> assets/audio/adam/home_yes_perfect_i_mean_sure_if_that_s_what_41ac6b.mp3
+
+adam_189  (shy, flustered, warm)
+Be at the table at seven. And don't peek.
+  -> assets/audio/adam/be_at_the_table_at_seven_and_don_t_peek_24eb64.mp3
+
+adam_190  (happy, smiling)
+Nice try. All I'll say: nothing crowded, nothing fancy. Table, seven o'clock.
+  -> assets/audio/adam/nice_try_all_i_ll_say_nothing_crowded_nothin_bbe0d5.mp3
+
+adam_191  (shy, flustered, warm)
+Okay, that's... a coincidence.
+  -> assets/audio/adam/okay_that_s_a_coincidence_49de1c.mp3
+
+adam_192  (shy, flustered, warm)
+That's... that's also nothing.
+  -> assets/audio/adam/that_s_that_s_also_nothing_70210a.mp3
+
+adam_193  (shy, flustered, warm)
+Warm. Very warm. That's all.
+  -> assets/audio/adam/warm_very_warm_that_s_all_9adc13.mp3
+
+adam_194  (surprised, startled)
+Okay, Emma. Decide. The suspense is killing me.
+  -> assets/audio/adam/okay_emma_decide_the_suspense_is_killing_me_f63763.mp3
+
+adam_195  (shy, flustered, warm)
+You've been snooping. I'm impressed. And scared.
+  -> assets/audio/adam/you_ve_been_snooping_i_m_impressed_and_scare_085d9d.mp3
+
+adam_196  (surprised, startled)
+Okay okay! Tonight. Seven. I'm making something. That's all you get.
+  -> assets/audio/adam/okay_okay_tonight_seven_i_m_making_something_083b10.mp3
+
+adam_197  (shy, flustered, warm)
+I've told you all I'm going to tell you.
+  -> assets/audio/adam/i_ve_told_you_all_i_m_going_to_tell_you_a613e7.mp3
+
+===== Sunday - The finale =====
+
+adam_198
+I was thinking about something...
+  -> assets/audio/adam/i_was_thinking_about_something_c7fe9e.mp3
+
+adam_199
+These two days made me realize that living together involves a LOT of decisions.
+  -> assets/audio/adam/these_two_days_made_me_realize_that_living_t_1a3ef4.mp3
+
+adam_200  (happy, smiling)
+The thermostat. We ended up at 21. I still haven't recovered.
+  -> assets/audio/adam/the_thermostat_we_ended_up_at_21_i_still_hav_ac83ba.mp3
+
+adam_201  (shy, flustered, warm)
+The dishes. Our relationship survived. The plates are still recovering.
+  -> assets/audio/adam/the_dishes_our_relationship_survived_the_pla_77ddbb.mp3
+
+adam_202  (happy, smiling)
+But I think we're getting pretty good at this. Two quick decisions. Ready?
+  -> assets/audio/adam/but_i_think_we_re_getting_pretty_good_at_thi_fee6aa.mp3
+
+adam_203
+One. I want a Sunday jar. Every week we both put something aside for a trip. Both of us, or it doesn't work.
+  -> assets/audio/adam/one_i_want_a_sunday_jar_every_week_we_both_p_847a37.mp3
+
+adam_204
+Safe. Practical. A little lonely.
+  -> assets/audio/adam/safe_practical_a_little_lonely_5acfb6.mp3
+
+adam_205
+Two. There's one free corner by the window. I want a desk. You want a reading nook.
+  -> assets/audio/adam/two_there_s_one_free_corner_by_the_window_i_64436d.mp3
+
+adam_206  (shy, flustered, warm)
+You first!
+  -> assets/audio/adam/you_first_68c620.mp3
+
+adam_207  (happy, smiling)
+...Okay. Desk on one side, nook on the other.
+  -> assets/audio/adam/okay_desk_on_one_side_nook_on_the_other_2a7e1d.mp3
+
+adam_208  (shy, flustered, warm)
+Okay. Close your eyes. No peeking.
+  -> assets/audio/adam/okay_close_your_eyes_no_peeking_333596.mp3
+
+adam_209  (happy, smiling)
+Open.
+  -> assets/audio/adam/open_0ada34.mp3
+
+adam_210  (happy, smiling)
+Good. That was the whole point.
+  -> assets/audio/adam/good_that_was_the_whole_point_4c3f13.mp3
+
+adam_211  (happy, smiling)
+It's a memory box. For our first weekend. For every weekend after.
+  -> assets/audio/adam/it_s_a_memory_box_for_our_first_weekend_for_290314.mp3
+
+adam_212  (shy, flustered, warm)
+The napkin from our first date. You drew a terrible cat on it.
+  -> assets/audio/adam/the_napkin_from_our_first_date_you_drew_a_te_af4c32.mp3
+
+adam_213  (happy, smiling)
+A tiny snowflake sticker that says 'compromise?'
+  -> assets/audio/adam/a_tiny_snowflake_sticker_that_says_compromis_a9aa4a.mp3
+
+adam_214  (happy, smiling)
+One popcorn kernel, in a very small bag.
+  -> assets/audio/adam/one_popcorn_kernel_in_a_very_small_bag_36c3fd.mp3
+
+adam_215  (shy, flustered, warm)
+A coupon: 'One dish-washing, redeemable... eventually.'
+  -> assets/audio/adam/a_coupon_one_dish_washing_redeemable_eventua_e6cdcd.mp3
+
+adam_216  (sad / deflated)
+A note: 'Replant Gerald?'
+  -> assets/audio/adam/a_note_replant_gerald_429a23.mp3
+
+adam_217  (happy, smiling)
+Every Sunday, we make one decision together. Big or small. And we put a reminder of it in the box.
+  -> assets/audio/adam/every_sunday_we_make_one_decision_together_b_f4d66e.mp3
+
+adam_218  (happy, smiling)
+No. I've installed a lock.
+  -> assets/audio/adam/no_i_ve_installed_a_lock_232e41.mp3
+
+adam_219  (shy, flustered, warm)
+Just kidding. I love you.
+  -> assets/audio/adam/just_kidding_i_love_you_65704c.mp3
+
+adam_220  (happy, smiling)
+The dishes. Four rounds, and you showed up every time. I might actually marry you again.
+  -> assets/audio/adam/the_dishes_four_rounds_and_you_showed_up_eve_f36c06.mp3
+
+adam_221  (happy, smiling)
+Deal. Thank you. Really.
+  -> assets/audio/adam/deal_thank_you_really_115107.mp3
+
+adam_222  (shy, flustered, warm)
+You READ it?! ...Okay. Good. That saves me a speech.
+  -> assets/audio/adam/you_read_it_okay_good_that_saves_me_a_speech_f0cfe1.mp3
+
+adam_223  (happy, smiling)
+A board-game die. 'Lucky six.'
+  -> assets/audio/adam/a_board_game_die_lucky_six_f6edfc.mp3
+
+adam_224  (happy, smiling)
+A laminated sponge: 'Co-Chef of Dishes.'
+  -> assets/audio/adam/a_laminated_sponge_co_chef_of_dishes_0acde7.mp3
+
+adam_225  (happy, smiling)
+A leaf from Gerald. He's doing great.
+  -> assets/audio/adam/a_leaf_from_gerald_he_s_doing_great_b1b6c8.mp3
+
+adam_226  (happy, smiling)
+The thermostat. We ended up at 22. I still haven't recovered.
+  -> assets/audio/adam/the_thermostat_we_ended_up_at_22_i_still_hav_a4e8d6.mp3
+
+adam_227  (sad / deflated)
+Oh. I put something in the jar. Alone. It's okay. It's... okay.
+  -> assets/audio/adam/oh_i_put_something_in_the_jar_alone_it_s_oka_d0873e.mp3
+
+adam_228  (shy, flustered, warm)
+Fine. The corner is yours. I'll work at the table like a medieval scribe.
+  -> assets/audio/adam/fine_the_corner_is_yours_i_ll_work_at_the_ta_fe1d51.mp3
+
+adam_229  (happy, smiling)
+The Sunday jar. Official.
+  -> assets/audio/adam/the_sunday_jar_official_c6474c.mp3
+
+adam_230  (angry / indignant)
+It's MY desk!
+  -> assets/audio/adam/it_s_my_desk_ec9dcf.mp3
+
+adam_231  (shy, flustered, warm)
+...We're being ridiculous. Chair and desk, both. Squeeze in.
+  -> assets/audio/adam/we_re_being_ridiculous_chair_and_desk_both_s_2937d3.mp3
+
+adam_232  (happy, smiling)
+If you are, I am. Fully. Scout's honor.
+  -> assets/audio/adam/if_you_are_i_am_fully_scout_s_honor_b69ac0.mp3
+
+adam_233  (happy, smiling)
+The thermostat. We ended up at 20. I still haven't recovered.
+  -> assets/audio/adam/the_thermostat_we_ended_up_at_20_i_still_hav_ab5a9e.mp3
+
+adam_234  (sad / deflated)
+I... may have wanted to keep my money flexible. Sorry. That wasn't fair to you.
+  -> assets/audio/adam/i_may_have_wanted_to_keep_my_money_flexible_014cc0.mp3
+
+adam_235  (happy, smiling)
+A sticky note: '20 degrees - negotiable.'
+  -> assets/audio/adam/a_sticky_note_20_degrees_negotiable_dd6185.mp3
+
+adam_236  (happy, smiling)
+The thermostat. We ended up at 18. I still haven't recovered.
+  -> assets/audio/adam/the_thermostat_we_ended_up_at_18_i_still_hav_d6ba24.mp3

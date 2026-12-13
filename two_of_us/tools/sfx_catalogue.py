@@ -1,0 +1,88 @@
+"""Catalogue de TOUS les effets sonores du jeu : nom du fichier, groupe, duree visee, description du son, moment ou il est joue.
+Source unique : tools/make_sfx.py fabrique les fichiers a partir de cette liste, tools/sfx_test.py les fait ecouter,
+tools/export_checklist.py / check_assets.py verifient qu'ils sont presents.
+Fichier attendu pour chaque nom : assets/audio/sfx/<nom>.wav  (.ogg / .mp3 acceptes aussi : le jeu essaie mp3, ogg, wav).
+Variantes : step_1, step_2... -> le jeu en choisit une au hasard quand on demande "step"."""
+
+# (nom, groupe, duree_visee_s, description du son, moment du jeu)
+SFX = [
+    # ---------------------------------------------------------------- interface
+    ("blip",          "ui",      0.03, "petit tic neutre de machine a ecrire (repli quand pas de blip par personnage)", "chaque lettre tapee dans la boite de dialogue"),
+    ("blip_narrator", "ui",      0.03, "tic doux, grave, un peu boise", "lettres tapees : narrateur"),
+    ("blip_emma",     "ui",      0.03, "tic doux, plus aigu", "lettres tapees : Emma"),
+    ("blip_adam",     "ui",      0.03, "tic doux, medium-grave", "lettres tapees : Adam"),
+    ("tick",          "ui",      0.04, "clic de bois sec et discret", "navigation dans un menu / entre deux choix"),
+    ("confirm",       "ui",      0.14, "deux notes montantes, douces (type marimba)", "valider dans un menu (Nouvelle partie, Reglages...)"),
+    ("back",          "ui",      0.12, "deux notes descendantes, douces", "fermer / revenir (Reprendre, Retour)"),
+    ("choose",        "ui",      0.14, "pincement chaud (pluck) court", "valider un choix de dialogue"),
+    ("pause",         "ui",      0.30, "petit 'whoomp' sourd + balayage de filtre vers le bas", "ouverture du menu pause"),
+    ("page_turn",     "ui",      0.35, "page de papier qu'on tourne", "ouvrir le journal (J), changer de page, page de l'ecran de bilan"),
+    ("journal_write", "ui",      0.70, "crayon qui gribouille 2-3 traits rapides sur papier", "une nouvelle entree est ecrite dans le journal"),
+    ("card",          "ui",      1.30, "carillon doux type boite a musique : 3 notes montantes qui s'eteignent", "carte de titre (Friday evening, Saturday morning...)"),
+    ("start",         "ui",      1.00, "petit arpege chaleureux majeur qui brille", "demarrer une nouvelle partie"),
+    ("pop",           "ui",      0.10, "bulle qui eclate, ronde et courte", "test de volume dans les reglages ; repli generique"),
+    # ---------------------------------------------------------------- jingles de retour (stingers)
+    ("good",          "stinger", 0.75, "arpege majeur ascendant 3-4 notes, timbre marimba/boite a musique, chaud et joyeux", "reussite / accord entre Emma et Adam"),
+    ("bad",           "stinger", 0.65, "deux notes descendantes un peu comiques (wah-wah doux), jamais agressif", "desaccord / echec / mauvaise surprise"),
+    ("clue",          "stinger", 0.90, "scintillement mysterieux ascendant (celesta), 4-5 notes legeres", "un indice est decouvert"),
+    ("stat_up",       "stinger", 0.25, "petit ping clair et brillant", "une jauge Amour/Confiance monte"),
+    ("stat_down",     "stinger", 0.25, "petit ping mat et grave, descendant", "une jauge Amour/Confiance baisse"),
+    ("womp",          "stinger", 1.00, "trombone triste comique 'wah wah wah waaah' (descente de 4 notes)", "Adam cherche la telecommande au mauvais endroit"),
+    ("found",         "stinger", 0.70, "deux notes de cuivre/kazoo triomphantes et comiques 'ta-da!'", "Adam trouve la telecommande"),
+    ("reveal",        "stinger", 2.40, "arpege de celesta/boite a musique, doux, emu, qui monte puis scintille et s'eteint", "revelation du diner du dimanche ('Open.')"),
+    ("drumroll",      "stinger", 1.10, "roulement de caisse claire aux balais, crescendo, termine par un petit cymbale/ping", "depouillement du vote des courses"),
+    ("caught",        "stinger", 0.80, "'dun-dun' comique : deux coups graves staccato + petite vibration", "Adam surprend Emma en train de fouiller"),
+    # ---------------------------------------------------------------- bruitages d'effets visuels (icones flottantes)
+    ("heart",         "fx",      0.50, "deux petites notes montantes tres douces + paillette", "icone coeur"),
+    ("anger",         "fx",      0.60, "grondement grave court + petit sifflement de vapeur", "icone colere"),
+    ("question",      "fx",      0.45, "'boing' montant, bois/ressort, comique", "icone point d'interrogation"),
+    ("sweat",         "fx",      0.40, "goutte 'plip' + petite gorgee nerveuse", "icone goutte de sueur (gene)"),
+    ("sparkle",       "fx",      0.60, "scintillement tres leger, 3 paillettes aigues", "icone etoile (souvenirs de la boite)"),
+    ("bubbles",       "fx",      0.70, "bulles de savon qui eclatent, 4-5 pops lumineux", "icone bulles (on lave)"),
+    ("dust",          "fx",      0.35, "petit nuage / poof sourd", "icone poussiere"),
+    ("zzz",           "fx",      0.80, "souffle doux + sinus descendant ondulant (ronflement tendre)", "icone zzz (on esquive la corvee)"),
+    # ---------------------------------------------------------------- pas
+    ("step_1",        "step",    0.12, "pas leger sur parquet de bois, variante 1", "marche sur le parquet (salon)"),
+    ("step_2",        "step",    0.12, "pas leger sur parquet, variante 2 (un peu plus aigu)", "idem"),
+    ("step_3",        "step",    0.12, "pas leger sur parquet, variante 3 (un peu plus grave)", "idem"),
+    ("step_4",        "step",    0.12, "pas leger sur parquet, variante 4", "idem"),
+    ("tile_1",        "step",    0.10, "pas sec et clair sur carrelage, variante 1", "marche dans la cuisine"),
+    ("tile_2",        "step",    0.10, "pas sur carrelage, variante 2", "idem"),
+    ("tile_3",        "step",    0.10, "pas sur carrelage, variante 3", "idem"),
+    # ---------------------------------------------------------------- bruitages d'objets / de scenes
+    ("interact",      "foley",   0.10, "petit tap doux de confirmation (E sur un objet)", "appuyer sur E sur un objet ou sur Adam"),
+    ("door_knock",    "foley",   0.95, "trois coups sur une porte en bois, naturels, legerement irreguliers", "la voisine frappe (vendredi soir)"),
+    ("door_open",     "foley",   1.20, "poignee, claquement de loquet, grincement de bois qui s'ouvre", "la porte de la cuisine se debloque"),
+    ("dial_up",       "foley",   0.75, "molette de thermostat : 5-6 cliquetis mecaniques qui montent en hauteur + bip electronique final", "la temperature monte"),
+    ("dial_down",     "foley",   0.75, "molette de thermostat : cliquetis qui descendent + bip grave final", "la temperature baisse"),
+    ("heater_on",     "foley",   1.90, "declic electrique, souffle de ventilateur qui monte doucement, 2 'tink' metalliques de radiateur", "le chauffage se met en marche (temperature >= 20)"),
+    ("couch_drag",    "foley",   0.95, "gros meuble qui racle un parquet : frottement saccade grave + petit choc en fin", "le canape bouge"),
+    ("couch_stuck",   "foley",   0.55, "poussee dans le vide : grognement de bois + choc sourd, le canape ne bouge pas", "desaccord sur le canape"),
+    ("plastic_rustle","foley",   0.95, "grand film plastique froisse qu'on tire", "le canape sort de son plastique"),
+    ("cushion",       "foley",   0.30, "coussin souleve / pose : thump de tissu doux", "Adam soulève un coussin ; Emma cache la telecommande"),
+    ("coin_flip",     "foley",   1.10, "piece lancee : ping metallique, rotation qui s'accelere, retombe et roule sur une table", "Emma tire a pile ou face"),
+    ("popcorn",       "foley",   1.70, "pop-corn au micro-ondes : pops espaces qui s'accelerent puis ralentissent", "on choisit la soiree film"),
+    ("dice",          "foley",   0.80, "boite de jeu secouee + des qui roulent sur un plateau", "on choisit le jeu de societe"),
+    ("dishes_wash",   "foley",   1.40, "robinet qui coule, eclaboussures, cliquetis de vaisselle, frottement d'eponge", "on lave la vaisselle"),
+    ("dishes_pile",   "foley",   0.70, "assiettes empilees qui cliquettent et se tassent", "la pile de vaisselle grossit"),
+    ("plates_wobble", "foley",   0.90, "pile d'assiettes qui vacille : tintements de ceramique de plus en plus rapides puis un dernier cling", "'I think that plate just moved'"),
+    ("dish_crash",    "foley",   1.10, "assiette qui tombe et casse, eclats de ceramique qui rebondissent", "personne ne lave : 'the sink chose violence'"),
+    ("splash",        "foley",   0.50, "eclaboussure d'eau courte et ronde", "repli : eau"),
+    ("water_pour",    "foley",   1.20, "arrosoir : eau qui coule dans de la terre, gouttes a la fin", "on arrose Gerald la plante"),
+    ("plant_crash",   "foley",   1.00, "pot de fleur qui tombe : choc, ceramique qui casse, terre qui s'eparpille", "Gerald se casse"),
+    ("plant_repot",   "foley",   1.20, "terre qu'on tasse, pelle, deux claques de main, ruban adhesif qu'on arrache", "on rempote Gerald"),
+    ("box_shuffle",   "foley",   0.80, "carton qu'on traine puis qu'on empile : frottement de papier epais + petit poum", "un carton de demenagement disparait"),
+    ("bag_rustle",    "foley",   0.90, "sac en papier froisse, anse qu'on attrape", "Adam cache un sachet dans le caddie"),
+    ("paper_rustle",  "foley",   0.80, "feuille de papier depliee, froissement leger", "lire la liste, la lettre, plier un bulletin de vote"),
+    ("phone_buzz",    "foley",   0.80, "telephone qui vibre sur une table en bois : 2 bzzt ronds", "Emma regarde le telephone d'Adam"),
+    ("fridge_open",   "foley",   0.75, "porte de frigo : arrachement du joint magnetique, souffle d'air froid, bourdonnement", "ouvrir le frigo"),
+    ("drawer",        "foley",   0.65, "tiroir en bois qui glisse, cliquetis d'objets a l'interieur", "fouiller le tiroir du buffet"),
+    ("match_strike",  "foley",   1.40, "allumette qui gratte, flamme qui s'allume (whoomp doux), petit crepitement", "les bougies s'allument"),
+    ("power_down",    "foley",   1.40, "coupure de courant : bourdonnement qui descend, gros clac de disjoncteur, silence", "panne d'electricite"),
+    ("power_up",      "foley",   1.00, "clac de relais, bourdonnement qui remonte, ampoule qui papillote 'tzzt'", "la lumiere revient"),
+    ("memory_box",    "foley",   1.60, "couvercle de petite boite en bois qui s'ouvre + 5-6 notes de boite a musique", "Adam ouvre la boite a souvenirs"),
+    ("birds",         "ambience",2.60, "quelques oiseaux doux du matin (gazouillis courts, discrets), pas stridents", "carte 'Saturday morning'"),
+]
+
+NAMES = [s[0] for s in SFX]
+GROUPS = {s[0]: s[1] for s in SFX}

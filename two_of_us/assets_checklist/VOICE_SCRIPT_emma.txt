@@ -1,0 +1,529 @@
+VOICE SCRIPT - EMMA - 125 lines
+Generate each line, save it as the file shown on the right. Same order as the story.
+[opt] = narrator choice prompt, optional (the game stays silent if the file is missing).
+
+===== Friday - Arrival =====
+
+emma_001  (happy, smiling)
+Renters, Adam. We're officially renters.
+  -> assets/audio/emma/renters_adam_we_re_officially_renters_1cb427.mp3
+
+emma_002  (happy, smiling)
+Oh my god! our first home! Our first bills! Our first argument over absolutely nothing!
+  -> assets/audio/emma/oh_my_god_our_first_home_our_first_bills_our_4d7d2c.mp3
+
+emma_003
+We've been here for thirty seconds.
+  -> assets/audio/emma/we_ve_been_here_for_thirty_seconds_0f3825.mp3
+
+emma_004  (happy, smiling)
+I'll go look at the thermostat. Please don't sue the apartment.
+  -> assets/audio/emma/i_ll_go_look_at_the_thermostat_please_don_t_dd25cf.mp3
+
+===== Friday - The thermostat =====
+
+emma_005  (surprised, startled)
+Oh no. What did I do?
+  -> assets/audio/emma/oh_no_what_did_i_do_479a5a.mp3
+
+emma_006
+It's a machine, Adam.
+  -> assets/audio/emma/it_s_a_machine_adam_ce06ca.mp3
+
+emma_007  (happy, smiling)
+Great. We can save money on groceries.
+  -> assets/audio/emma/great_we_can_save_money_on_groceries_e359f7.mp3
+
+emma_008  (angry / indignant)
+21?! That's not a temperature, that's a surrender.
+  -> assets/audio/emma/21_that_s_not_a_temperature_that_s_a_surrend_45115b.mp3
+
+emma_009  (happy, smiling)
+I'll send them a farewell card.
+  -> assets/audio/emma/i_ll_send_them_a_farewell_card_87160e.mp3
+
+emma_010  (happy, smiling)
+Tell it to stay strong.
+  -> assets/audio/emma/tell_it_to_stay_strong_efc20d.mp3
+
+emma_011  (surprised, startled)
+I said 20! I met you halfway and you kept walking.
+  -> assets/audio/emma/i_said_20_i_met_you_halfway_and_you_kept_wal_d3de7e.mp3
+
+emma_012  (shy, flustered, warm)
+Write it down. This never happens again.
+  -> assets/audio/emma/write_it_down_this_never_happens_again_b4e39f.mp3
+
+emma_013  (happy, smiling)
+Look at you. Cozy and defeated.
+  -> assets/audio/emma/look_at_you_cozy_and_defeated_baba49.mp3
+
+===== Friday - The couch =====
+
+emma_014  (happy, smiling)
+The couch! Our first real furniture purchase!
+  -> assets/audio/emma/the_couch_our_first_real_furniture_purchase_06ac00.mp3
+
+emma_015  (surprised, startled)
+Excuse me?
+  -> assets/audio/emma/excuse_me_e35f4b.mp3
+
+emma_016  (happy, smiling)
+Obviously the window. Natural light, beautiful mornings!
+  -> assets/audio/emma/obviously_the_window_natural_light_beautiful_d74d31.mp3
+
+emma_017  (surprised, startled)
+Adam. We're losing a fight against a sofa.
+  -> assets/audio/emma/adam_we_re_losing_a_fight_against_a_sofa_3811a5.mp3
+
+emma_018  (shy, flustered, warm)
+Fine. Movie nights it is. But the window gets a plant.
+  -> assets/audio/emma/fine_movie_nights_it_is_but_the_window_gets_6764a2.mp3
+
+emma_019  (happy, smiling)
+Look at that light! Our living room is gorgeous.
+  -> assets/audio/emma/look_at_that_light_our_living_room_is_gorgeo_80cb09.mp3
+
+emma_020
+Wait. Before we lift anything: what do YOU want?
+  -> assets/audio/emma/wait_before_we_lift_anything_what_do_you_wan_88e3f0.mp3
+
+emma_021  (sad / deflated)
+It's... modern. Very modern. Extremely intentional.
+  -> assets/audio/emma/it_s_modern_very_modern_extremely_intentiona_9a11fd.mp3
+
+emma_022  (happy, smiling)
+We should charge people to move it.
+  -> assets/audio/emma/we_should_charge_people_to_move_it_12a938.mp3
+
+===== Friday - Movie night =====
+
+emma_023
+I was thinking about playing something together.
+  -> assets/audio/emma/i_was_thinking_about_playing_something_toget_648a7f.mp3
+
+emma_024  (shy, flustered, warm)
+Fine. Movie. But I pick the blanket. Since it's the only power I have in this relationship.
+  -> assets/audio/emma/fine_movie_but_i_pick_the_blanket_since_it_s_0118b5.mp3
+
+emma_025  (happy, smiling)
+You're holding the popcorn like it's a trophy.
+  -> assets/audio/emma/you_re_holding_the_popcorn_like_it_s_a_troph_acf464.mp3
+
+emma_026  (happy, smiling)
+Again. Same time, no peeking.
+  -> assets/audio/emma/again_same_time_no_peeking_ab3edd.mp3
+
+emma_027
+Seriously though. What do you want tonight?
+  -> assets/audio/emma/seriously_though_what_do_you_want_tonight_92aa6c.mp3
+
+emma_028
+Or... we could go out? Real cinema, real people.
+  -> assets/audio/emma/or_we_could_go_out_real_cinema_real_people_2ce4d0.mp3
+
+emma_029  (happy, smiling)
+We'll call it a 'cultural evening'.
+  -> assets/audio/emma/we_ll_call_it_a_cultural_evening_bce134.mp3
+
+===== Friday - The remote =====
+
+emma_030  (happy, smiling)
+Easy. I hide it under a cushion, you guess. Best of five.
+  -> assets/audio/emma/easy_i_hide_it_under_a_cushion_you_guess_bes_bff2ba.mp3
+
+emma_031  (surprised, startled)
+You had a plan the whole time, didn't you.
+  -> assets/audio/emma/you_had_a_plan_the_whole_time_didn_t_you_461a86.mp3
+
+emma_032  (happy, smiling)
+3 to 2. Tonight we watch what I want.
+  -> assets/audio/emma/3_to_2_tonight_we_watch_what_i_want_39343b.mp3
+
+emma_033  (happy, smiling)
+3 to 0. Tonight we watch what I want.
+  -> assets/audio/emma/3_to_0_tonight_we_watch_what_i_want_fc392e.mp3
+
+emma_034  (happy, smiling)
+3 to 1. Tonight we watch what I want.
+  -> assets/audio/emma/3_to_1_tonight_we_watch_what_i_want_263c84.mp3
+
+===== Conversations with Adam (any day) =====
+
+emma_035 [opt]
+What do you say?
+  -> assets/audio/emma/what_do_you_say_d92d57.mp3
+
+emma_036
+Even the bad ones?
+  -> assets/audio/emma/even_the_bad_ones_62ed88.mp3
+
+emma_037
+I didn't say you were.
+  -> assets/audio/emma/i_didn_t_say_you_were_2d6a1e.mp3
+
+emma_038
+Don't get used to it.
+  -> assets/audio/emma/don_t_get_used_to_it_23146e.mp3
+
+emma_039
+What happened?
+  -> assets/audio/emma/what_happened_acbf44.mp3
+
+emma_040
+You're hiding something...
+  -> assets/audio/emma/you_re_hiding_something_db6d24.mp3
+
+emma_041
+And one sock.
+  -> assets/audio/emma/and_one_sock_bc7ac8.mp3
+
+emma_042
+And?
+  -> assets/audio/emma/and_5285f0.mp3
+
+emma_043
+It's a plant, Adam.
+  -> assets/audio/emma/it_s_a_plant_adam_9978e2.mp3
+
+emma_044
+Of course!
+  -> assets/audio/emma/of_course_981bc9.mp3
+
+emma_045
+How long is it?
+  -> assets/audio/emma/how_long_is_it_c6b53f.mp3
+
+===== Exploring objects (any day) =====
+
+emma_046
+Box marked 'misc'. Inside: 14 cables, one sock, no explanation.
+  -> assets/audio/emma/box_marked_misc_inside_14_cables_one_sock_no_0780e5.mp3
+
+emma_047  (happy, smiling)
+Our first date at the cafe on the corner. It rained the whole time.
+  -> assets/audio/emma/our_first_date_at_the_cafe_on_the_corner_it_0263f4.mp3
+
+emma_048  (shy, flustered, warm)
+You had a tiny umbrella. I laughed for ten minutes.
+  -> assets/audio/emma/you_had_a_tiny_umbrella_i_laughed_for_ten_mi_703b54.mp3
+
+emma_049
+Friday: unpack. Saturday: chores and groceries.
+  -> assets/audio/emma/friday_unpack_saturday_chores_and_groceries_960e95.mp3
+
+emma_050  (surprised, startled)
+Sunday, 7 pm: a star, and 'Don't ask!' in Adam's handwriting.
+  -> assets/audio/emma/sunday_7_pm_a_star_and_don_t_ask_in_adam_s_h_daef97.mp3
+
+emma_051  (happy, smiling)
+(She's going to love the couch.)
+  -> assets/audio/emma/she_s_going_to_love_the_couch_c53fbf.mp3
+
+emma_052  (happy, smiling)
+Adam's sci-fi next to my cookbooks. It looks like two countries sharing a border.
+  -> assets/audio/emma/adam_s_sci_fi_next_to_my_cookbooks_it_looks_c75742.mp3
+
+emma_053  (happy, smiling)
+There you go, Gerald.
+  -> assets/audio/emma/there_you_go_gerald_43da1b.mp3
+
+emma_054  (happy, smiling)
+Gerald is doing great. Don't hover.
+  -> assets/audio/emma/gerald_is_doing_great_don_t_hover_2d1b65.mp3
+
+emma_055
+18 degrees. Perfectly reasonable.
+  -> assets/audio/emma/18_degrees_perfectly_reasonable_2edce3.mp3
+
+emma_056  (happy, smiling)
+Look at that light. We live here now. Still weird to say.
+  -> assets/audio/emma/look_at_that_light_we_live_here_now_still_we_f900c0.mp3
+
+emma_057  (shy, flustered, warm)
+He kept all of these?
+  -> assets/audio/emma/he_kept_all_of_these_7748bc.mp3
+
+emma_058  (surprised, startled)
+A box?
+  -> assets/audio/emma/a_box_233a38.mp3
+
+emma_059
+They have potential.
+  -> assets/audio/emma/they_have_potential_309b8d.mp3
+
+emma_060
+Batteries, menus, and things I'm not supposed to look at twice.
+  -> assets/audio/emma/batteries_menus_and_things_i_m_not_supposed_959480.mp3
+
+emma_061
+He underlined half of this novel. I'd never dare.
+  -> assets/audio/emma/he_underlined_half_of_this_novel_i_d_never_d_26fa39.mp3
+
+emma_062
+Our first moving-day photo. You're holding a lamp like a trophy.
+  -> assets/audio/emma/our_first_moving_day_photo_you_re_holding_a_12cbdd.mp3
+
+===== Object comments (any day) =====
+
+emma_063
+Why do we own three kinds of mustard and no vegetables?
+  -> assets/audio/emma/why_do_we_own_three_kinds_of_mustard_and_no_a09f81.mp3
+
+emma_064
+It's a very nice TV. For a very small living room.
+  -> assets/audio/emma/it_s_a_very_nice_tv_for_a_very_small_living_a5cef2.mp3
+
+emma_065
+It's off, and it's still the loudest object in the room.
+  -> assets/audio/emma/it_s_off_and_it_s_still_the_loudest_object_i_2fdf41.mp3
+
+emma_066
+Your books and mine, mixed together. It's basically a marriage certificate.
+  -> assets/audio/emma/your_books_and_mine_mixed_together_it_s_basi_9df896.mp3
+
+emma_067
+He's called Gerald. He's already judging our living room.
+  -> assets/audio/emma/he_s_called_gerald_he_s_already_judging_our_67ade7.mp3
+
+emma_068
+Boxes marked 'misc'. The most dangerous label in the world.
+  -> assets/audio/emma/boxes_marked_misc_the_most_dangerous_label_i_348dd8.mp3
+
+emma_069
+Our first stove. Please let it be easy to clean.
+  -> assets/audio/emma/our_first_stove_please_let_it_be_easy_to_cle_13f1e3.mp3
+
+emma_070
+Our first dinner at our own table. Crumbs included.
+  -> assets/audio/emma/our_first_dinner_at_our_own_table_crumbs_inc_6ffbd8.mp3
+
+emma_071
+Nothing special here.
+  -> assets/audio/emma/nothing_special_here_c9e1c4.mp3
+
+emma_072
+Sunbathing on the couch. I could live here.
+  -> assets/audio/emma/sunbathing_on_the_couch_i_could_live_here_a50671.mp3
+
+emma_073
+It looks... lived in. Very lived in.
+  -> assets/audio/emma/it_looks_lived_in_very_lived_in_4f6c30.mp3
+
+emma_074
+A clean sink. We should do this more often.
+  -> assets/audio/emma/a_clean_sink_we_should_do_this_more_often_3cb0d6.mp3
+
+emma_075
+It's diagonal. It's modern. It's fine.
+  -> assets/audio/emma/it_s_diagonal_it_s_modern_it_s_fine_544e93.mp3
+
+===== Night events and day changes =====
+
+emma_076  (happy, smiling)
+Of course! Back Monday.
+  -> assets/audio/emma/of_course_back_monday_b0d0a4.mp3
+
+emma_077  (happy, smiling)
+Nobody is panicking. You are squeezing my arm.
+  -> assets/audio/emma/nobody_is_panicking_you_are_squeezing_my_arm_a136b0.mp3
+
+emma_078  (happy, smiling)
+It's just a fridge, Adam.
+  -> assets/audio/emma/it_s_just_a_fridge_adam_5b7fb2.mp3
+
+emma_079  (shy, flustered, warm)
+Mine too.
+  -> assets/audio/emma/mine_too_640c4a.mp3
+
+emma_080  (happy, smiling)
+There. A bit of tape and a new pot. He looks brave.
+  -> assets/audio/emma/there_a_bit_of_tape_and_a_new_pot_he_looks_b_7721af.mp3
+
+emma_081  (shy, flustered, warm)
+...He's planning something.
+  -> assets/audio/emma/he_s_planning_something_ed9fb2.mp3
+
+emma_082  (happy, smiling)
+It was a tragedy.
+  -> assets/audio/emma/it_was_a_tragedy_8c7883.mp3
+
+emma_083  (sad / deflated)
+Poor Gerald. Soon.
+  -> assets/audio/emma/poor_gerald_soon_2e7892.mp3
+
+emma_084
+Sorry, we're still unpacking. Maybe next week?
+  -> assets/audio/emma/sorry_we_re_still_unpacking_maybe_next_week_6e87cf.mp3
+
+emma_085
+Okay, okay. Accidents happen.
+  -> assets/audio/emma/okay_okay_accidents_happen_127fc1.mp3
+
+emma_086
+(You still owe me a plant, Adam.)
+  -> assets/audio/emma/you_still_owe_me_a_plant_adam_891d0f.mp3
+
+===== Saturday - The dishes =====
+
+emma_087
+It's just a few plates.
+  -> assets/audio/emma/it_s_just_a_few_plates_9f0f52.mp3
+
+emma_088  (happy, smiling)
+Then congratulations. You're a father.
+  -> assets/audio/emma/then_congratulations_you_re_a_father_53a3d5.mp3
+
+emma_089  (shy, flustered, warm)
+I was about to help! In a minute. Or two.
+  -> assets/audio/emma/i_was_about_to_help_in_a_minute_or_two_5d2043.mp3
+
+emma_090  (angry / indignant)
+Sure. Go. I LOVE washing dishes. It's my passion. My destiny.
+  -> assets/audio/emma/sure_go_i_love_washing_dishes_it_s_my_passio_c15a91.mp3
+
+emma_091  (sad / deflated)
+...Yeah. Fair.
+  -> assets/audio/emma/yeah_fair_29852c.mp3
+
+===== Saturday - The groceries =====
+
+emma_092  (happy, smiling)
+And snacks. Snacks are essential to my survival.
+  -> assets/audio/emma/and_snacks_snacks_are_essential_to_my_surviv_6fa5c4.mp3
+
+emma_093
+I have priorities, Adam.
+  -> assets/audio/emma/i_have_priorities_adam_e07c62.mp3
+
+emma_094  (sad / deflated)
+No treats? Fine. I'll just stare at the biscuits in the supermarket next time.
+  -> assets/audio/emma/no_treats_fine_i_ll_just_stare_at_the_biscui_0e09ef.mp3
+
+emma_095
+(Essentials, then home stuff. I know how he ranks things.)
+  -> assets/audio/emma/essentials_then_home_stuff_i_know_how_he_ran_a0ef1d.mp3
+
+emma_096  (happy, smiling)
+Fresh food. We're basically responsible adults now.
+  -> assets/audio/emma/fresh_food_we_re_basically_responsible_adult_85a48d.mp3
+
+emma_097
+What matters most to you?
+  -> assets/audio/emma/what_matters_most_to_you_0400fb.mp3
+
+emma_098  (happy, smiling)
+WE GOT TREATS! This is what financial freedom feels like!
+  -> assets/audio/emma/we_got_treats_this_is_what_financial_freedom_f8ed57.mp3
+
+emma_099
+You wrote a list. Let me see.
+  -> assets/audio/emma/you_wrote_a_list_let_me_see_a411a1.mp3
+
+===== Sunday - The surprise =====
+
+emma_100
+We live together, Adam.
+  -> assets/audio/emma/we_live_together_adam_08e813.mp3
+
+emma_101
+Why are you standing in front of the table?
+  -> assets/audio/emma/why_are_you_standing_in_front_of_the_table_f81ae9.mp3
+
+emma_102
+Very convenient.
+  -> assets/audio/emma/very_convenient_b9ee56.mp3
+
+emma_103
+Those old ticket stubs in the drawer.
+  -> assets/audio/emma/those_old_ticket_stubs_in_the_drawer_208342.mp3
+
+emma_104
+Your letter. About this street.
+  -> assets/audio/emma/your_letter_about_this_street_5de907.mp3
+
+emma_105
+Candles and 'the good pasta' on your list.
+  -> assets/audio/emma/candles_and_the_good_pasta_on_your_list_346138.mp3
+
+emma_106
+That message: 'Did you finish the box yet?'
+  -> assets/audio/emma/that_message_did_you_finish_the_box_yet_8d0956.mp3
+
+emma_107
+You keep dodging my questions.
+  -> assets/audio/emma/you_keep_dodging_my_questions_23b622.mp3
+
+emma_108
+The little bag from the store.
+  -> assets/audio/emma/the_little_bag_from_the_store_172aaa.mp3
+
+emma_109
+Hmm. I don't have anything concrete yet.
+  -> assets/audio/emma/hmm_i_don_t_have_anything_concrete_yet_9511aa.mp3
+
+emma_110
+Sunday, 7 pm. A star on the calendar.
+  -> assets/audio/emma/sunday_7_pm_a_star_on_the_calendar_f5e89b.mp3
+
+===== Sunday - The finale =====
+
+emma_111  (happy, smiling)
+Like what to eat, where to put the couch, and why you think 18 degrees is a human rights violation.
+  -> assets/audio/emma/like_what_to_eat_where_to_put_the_couch_and_3e2309.mp3
+
+emma_112  (happy, smiling)
+I do. It's a very good corner.
+  -> assets/audio/emma/i_do_it_s_a_very_good_corner_a3e51d.mp3
+
+emma_113  (shy, flustered, warm)
+No, you first!
+  -> assets/audio/emma/no_you_first_0260f5.mp3
+
+emma_114  (surprised, startled)
+I had no idea! None!
+  -> assets/audio/emma/i_had_no_idea_none_e79c42.mp3
+
+emma_115  (happy, smiling)
+So... the thermostat is on the agenda next Sunday?
+  -> assets/audio/emma/so_the_thermostat_is_on_the_agenda_next_sund_af9ab1.mp3
+
+emma_116  (surprised, startled)
+YOU WHAT?!
+  -> assets/audio/emma/you_what_79658d.mp3
+
+emma_117  (shy, flustered, warm)
+We're still learning. But I like learning with you.
+  -> assets/audio/emma/we_re_still_learning_but_i_like_learning_wit_38d0e5.mp3
+
+emma_118
+Okay. Desk. But I get the window seat on weekends.
+  -> assets/audio/emma/okay_desk_but_i_get_the_window_seat_on_weeke_643cdd.mp3
+
+emma_119  (happy, smiling)
+The list on the fridge. 'Candles', 'the good pasta'. I should have known.
+  -> assets/audio/emma/the_list_on_the_fridge_candles_the_good_past_5bab92.mp3
+
+emma_120  (happy, smiling)
+Nora's message. 'Did you finish the box yet?' It was this?
+  -> assets/audio/emma/nora_s_message_did_you_finish_the_box_yet_it_1fde97.mp3
+
+emma_121  (shy, flustered, warm)
+I read your letter. About the street. About walking past this building.
+  -> assets/audio/emma/i_read_your_letter_about_the_street_about_wa_242003.mp3
+
+emma_122  (angry / indignant)
+It's MY corner!
+  -> assets/audio/emma/it_s_my_corner_740137.mp3
+
+emma_123  (shy, flustered, warm)
+A jar, a corner, a box. We're getting good at this.
+  -> assets/audio/emma/a_jar_a_corner_a_box_we_re_getting_good_at_t_54effa.mp3
+
+emma_124  (shy, flustered, warm)
+We're getting good at this. Slowly.
+  -> assets/audio/emma/we_re_getting_good_at_this_slowly_0706b0.mp3
+
+emma_125
+Are you really in?
+  -> assets/audio/emma/are_you_really_in_996dca.mp3
